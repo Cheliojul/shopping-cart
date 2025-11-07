@@ -1,0 +1,43 @@
+.app {
+  min-height: 100vh;
+  padding: 48px 24px 64px;
+  background: linear-gradient(0deg, #bcddf8 0%, #f0eef8 80%);
+}
+
+.app__header {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.app__title {
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #1f2933;
+}
+
+.app__subtitle {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #6b7b8c;
+}
+
+.app__content {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(320px, 1fr);
+  gap: 32px;
+  max-width: 1100px;
+  margin: 48px auto 0;
+}
+
+.app__catalog {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 960px) {
+  .app__content {
+    grid-template-columns: 1fr;
+  }
+}

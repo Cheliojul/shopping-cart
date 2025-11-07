@@ -1,0 +1,15 @@
+.summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.05rem;
+  color: #333c44;
+}
+
+.summary-row__label {
+  padding-left: 1rem;
+}
+
+.summary-row__amount {
+  color: #1f2933;
+}
